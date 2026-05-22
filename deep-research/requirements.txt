@@ -1,0 +1,16 @@
+# Deep Research Skill Dependencies
+#
+# Core: Python 3.9+ standard library only. No pip install needed.
+#
+# Optional tools (not Python packages):
+#
+# omnisearch MCP — multi-provider search (Tavily, Brave, Linkup, GitHub)
+#   Configured in ~/.mcp.json as "omnisearch" (npx -y mcp-omnisearch)
+#   Tools: mcp__omnisearch__web_search, ai_search, github_search, web_extract
+#
+# SearXNG (local) — specialized engines for cross-reference (Reddit, HN, arxiv, SO)
+#   Running at http://127.0.0.1:8888, managed via launchd com.leolabedan.searxng
+#
+# weasyprint — PDF generation from HTML reports
+#   Install: pip install weasyprint
+#   Used by: reference/html-generation.md (Phase 8 PDF output)
